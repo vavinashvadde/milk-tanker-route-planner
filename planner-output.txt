@@ -1,0 +1,11 @@
+Scenario A_normal: centres visited once=30
+Total cost: Rs 24310.20; tankers=2; trips=19
+
+Three project checks:
+1. Every positive-milk centre is visited exactly once: PASS
+2. No trip exceeds its assigned tanker's capacity: PASS
+3. Hand-checked shortest distances C06=10.2 km and C13=5.5 km: PASS
+
+Dispatcher baseline from dispatcher_brief.md: Rs 27447.40
+Greedy planner result: Rs 24310.20
+Saving: Rs 3137.20
